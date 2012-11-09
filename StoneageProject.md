@@ -13,6 +13,7 @@ Project Guidelines:
  - We will at some point implement a simple game-loop running some sort of
    text-based console UI. In short: a full-blown UI implementation is not a
    primary goal.
+
 ----------------------------------------------------------------------------
 
 In order to have some kind of milestones, this is a proposal for some 
