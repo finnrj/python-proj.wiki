@@ -8,12 +8,11 @@ Project Guidelines:
 
 - Unit-test for all classes is a must.
 
-- A bug is just a unit-test you haven't written yet...
+- A bug is just a unit-test you haven't written yet.
 
- - We will at some point implement a simple game-loop running some sort of
-   text-based console UI. In short: a full-blown UI implementation is not a
-   primary goal.
-
+- We will at some point implement a simple game-loop running some sort of
+  text-based console UI. In short: a full-blown UI implementation is not a
+  primary goal.
 ----------------------------------------------------------------------------
 
 In order to have some kind of milestones, this is a proposal for some 
