@@ -1,3 +1,9 @@
+The goal ist to develop an AI (robot) that can play the boardgame 'Stoneage':
+http://www.yucata.de/en/Rules/StoneAge
+
+In the end we hope to have an AI implementation, where you can program and try
+out different playing-strategies (Strategy Pattern?).
+
 ---------------------
 Project Guidelines:
 ---------------------
