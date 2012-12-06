@@ -1,9 +1,8 @@
 Tests missing:
 ----------------------------------
+- implement player.placePersons and non-empty resources
 
-- putting person on building tiles
-
-- buying a building tile
+- buying a building tile (not necessary until reap phase ist established)
 
 - testing game finished condition
 
@@ -11,4 +10,4 @@ Tests missing:
 
 - testing game processRound()
 
-- 
+- private methods !?
