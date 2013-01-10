@@ -1,11 +1,6 @@
-Tests missing:
+Tests and features missing:
 ----------------------------------
-- test player for a couple of rounds
+- add resource count to the final score
 
-- make pretty-print ;-)
+- all huts
 
-- testing game finished condition
-
-- testing game processRound()
-
-- private methods !?
