@@ -2,5 +2,7 @@ Tests and features missing:
 ----------------------------------
 - add resource count to the final score
 
-- all huts
+- special huts
+
+- AnyHut has funny value calculating: = last calculated self.costs
 
