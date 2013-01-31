@@ -4,4 +4,4 @@ Tests and features missing:
 
 - AnyHut has funny value calculating: = last calculated self.costs
 
-- CountHut.costs( ) is defect ;-)
+- ERRORS!! in PlayerTest and BoardTest
