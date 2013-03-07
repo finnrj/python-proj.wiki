@@ -1,8 +1,5 @@
 Tests and features missing:
 ----------------------------------
-
--- show player output after each turn
-
--- adding a second player
+-- errors all over .........
 
 -- adding input possibilities
