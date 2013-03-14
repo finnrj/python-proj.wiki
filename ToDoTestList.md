@@ -1,5 +1,7 @@
 Tests and features missing:
 ----------------------------------
--- errors all over .........
+-- evaluate the huts fairly ;-)
+
+-- shift start player after each round
 
 -- adding input possibilities
