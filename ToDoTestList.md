@@ -1,5 +1,5 @@
 Tests and features missing:
-----------------------------------
+------------------------------------------------------------
 -- adding input possibilities (human player coming up ;-) )
 
 -- getting some format for inputs!?
