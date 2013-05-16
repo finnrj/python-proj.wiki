@@ -1,4 +1,6 @@
 Tests and features missing:
 ------------------------------------------------------------
 
--- work on toolbox :-)
+-- work further on toolbox :-)
+
+-- introduce the toolsmith
