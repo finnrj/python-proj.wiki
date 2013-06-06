@@ -1,7 +1,6 @@
 Tests and features missing:
 ------------------------------------------------------------
-
--- evil "toolbox is a list" bug (StupidBotStrategyTest) :-(
+-- DO REFACTOR the ugly duckling code.....
 
 -- start using them tools :-)
 
