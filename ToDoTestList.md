@@ -1,6 +1,8 @@
 Tests and features missing:
 ------------------------------------------------------------
--- start using them tools :-)
+-- errors in ResourceTest :-(
+
+-- make humans use them tools :-)
 
 -- player decides the resources-reaping order
 
