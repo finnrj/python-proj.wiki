@@ -1,10 +1,6 @@
 Tests and features missing:
 ------------------------------------------------------------
--- make humans use them tools :-)
-
-* edit toolToUse in human strategy
-* use helper method of strategy to fetch input for tool use
-* improve testHumanToolToUse in HumanStrategyTest
+-- somehow reduce the console output (make it easy to gain an overview...)
 
 -- player decides the resources-reaping order
 
