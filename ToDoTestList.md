@@ -1,7 +1,7 @@
 Tests and features missing:
 ------------------------------------------------------------
--- somehow reduce the console output (make it easy to gain an overview...)
+-- resource-reaping automatically when only one (left)
 
--- player decides the resources-reaping order
+-- take a look on them cards......
 
 -- use abstract Baseclases !?
