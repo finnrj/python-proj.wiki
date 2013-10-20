@@ -1,5 +1,5 @@
 Tests and features missing:
 ------------------------------------------------------------
--- take a look on them cards......
-
+-- add more cards
+-- use joker ressources
 -- use abstract Baseclases !?
