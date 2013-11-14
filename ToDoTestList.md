@@ -1,7 +1,8 @@
 Tests and features missing:
 ------------------------------------------------------------
--- consequently pass list of players through by reapResources
--- add two last green cards
+-- add last green card (extra card card)
+   - building card pile on board
+   - passing board to card.action?
 -- add the multiplier cards
 -- use joker ressources (10)
 -- use abstract Baseclases !?
