@@ -1,7 +1,6 @@
 Tests and features missing:
 ------------------------------------------------------------
-* complete card pile on board
+* tests for using onetime-tools
 * make it possible to put people on cards
-* add the remaining multiplier cards
 * use joker ressources (10)
 * use abstract Baseclases !?
