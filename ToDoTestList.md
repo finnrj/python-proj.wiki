@@ -1,5 +1,6 @@
 Tests and features missing:
 ------------------------------------------------------------
+* refactor the color-showing only to appear in player class
 * tests for using onetime-tools
 * use joker resources (10)
 
