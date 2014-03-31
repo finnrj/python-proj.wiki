@@ -1,6 +1,5 @@
 Tests and features missing:
 ------------------------------------------------------------
-* sort players by scores when outputting
 * tests for using onetime-tools 
 * use joker resources (10)
 
