@@ -11,7 +11,6 @@ Tests and features missing:
 * make it possible to put people on cards
 
 * show cardpoints with multipliers and types
-* show players state when players turn
 
 * use '!' to show players score
 * use '?' to show legend
