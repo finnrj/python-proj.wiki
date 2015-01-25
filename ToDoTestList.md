@@ -1,5 +1,6 @@
 Tests and features missing:
 ------------------------------------------------------------
+* problem when using joker resources?
 * use a dedicated class for the resource list
 * implement payment for cards
 
