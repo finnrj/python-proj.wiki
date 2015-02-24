@@ -12,3 +12,16 @@ Tests and features missing:
 * use '?' to show legend
 * use abstract Baseclasses !?
 
+
+BUGS!!!!!!!!!!!!!!!
+--------------------------------------------------------------------------
+
+trying to remove gold from [<Resource.clay: 4>, <Resource.clay: 4>, <Resource.clay: 4>, <Resource.wood: 3>, <Resource.wood: 3>, <Resource.joker: 10>, <Resource.joker: 10>]
+trying to remove gold from [<Resource.clay: 4>, <Resource.clay: 4>, <Resource.wood: 3>, <Resource.joker: 10>, <Resource.joker: 10>]
+trying to remove gold from [<Resource.clay: 4>, <Resource.clay: 4>, <Resource.clay: 4>, <Resource.wood: 3>, <Resource.wood: 3>, <Resource.joker: 10>, <Resource.joker: 10>]
+trying to remove gold from [<Resource.clay: 4>, <Resource.clay: 4>, <Resource.wood: 3>, <Resource.joker: 10>, <Resource.joker: 10>]
+--------------------------------------------------------------------------
+
+Cards are getting cheaper while reaping resources!!!!
+
+--------------------------------------------------------------------------
